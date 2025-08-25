@@ -1,0 +1,27 @@
+---
+applyTo: "src/backend/**/*.go"
+---
+
+## 백엔드 환경 설정
+
+### 사전 준비
+- **golang:** v1.24.6
+
+### 백엔드 서비스
+- Access at: http://localhost:1323/
+- 프론트엔드 소스: `src/backend/`
+
+--
+
+## 백엔드 폴더 구조
+src/backend/
+├── cmd/          # 서버 실행 명령어 정의
+├── internal/     # API 서버 관련 코드
+├── pkg/          # API 서버 개발에 필요한 코드 (e.g. Logger)
+├── main.go       # 메인 엔트리포인트
+
+## 핵심 기술
+- **echo** for web framework
+- **echo-jwt** for jwt
+- **sqlite** for database
+- **viper** for cmd

@@ -1,0 +1,35 @@
+---
+applyTo: "src/frontend/**/*.ts,src/frontend/**/*.tsx,src/frontend/**/*.js,src/frontend/**/*.jsx,src/frontend/**/*.css,src/frontend/**/*.scss,src/frontend/**/*.json,src/frontend/package*.json,src/frontend/vite.config.*,src/frontend/tailwind.config.*,src/frontend/tsconfig.json"
+---
+
+## 프론트엔드 환경 설정
+
+### 사전 준비
+- **Node.js:** v22.12 LTS for JavaScript runtime
+- **Package Manager:** npm (v10.9) for dependency management
+- **Development Tools:** Vite for build tooling
+
+### 프론트엔드 서비스
+- Hot-reload 활성화 (UI 변경 확인)
+- Access at: http://localhost:3000/
+- 프론트엔드 소스: `src/frontend/`
+
+--
+
+## 프론트엔드 폴더 구조
+src/frontend/
+├── components/          # Reusable UI components
+├── pages/              # Page-level components
+├── icons/              # Component icons and lazy loading
+├── stores/             # State management (Zustand)
+├── types/              # TypeScript type definitions
+├── utils/              # Utility functions
+├── hooks/              # Custom React hooks
+├── services/           # API service functions
+└── assets/             # Static assets
+
+## 핵심 기술
+- **React 18** with TypeScript
+- **Vite** for build tooling and dev server
+- **Tailwind CSS** for styling
+- **Lucide React** for icons
